@@ -22,8 +22,8 @@ class MainViewModel(
     fun sendRequest() {
         val prompt = when (_state.value.selectedQuestion) {
             "weather_paris" -> "Какая погода в Париже?"
-            "weather_london" -> "Какая погода в Лондоне?"
-            "weather_rome" -> "Какая погода в Риме?"
+            "simple_calculation" -> "2 + 2 * 2 = ?"
+            "usd currency rates" -> "Какой курс доллара?"
             else -> "Какая погода?"
         }
 

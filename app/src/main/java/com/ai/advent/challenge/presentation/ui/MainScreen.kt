@@ -32,9 +32,9 @@ fun MainScreen(vm: MainViewModel, modifier: Modifier = Modifier) {
         Text("Select question")
 
         listOf(
-            "weather_paris" to "Paris",
-            "weather_london" to "London",
-            "weather_rome" to "Rome"
+            "weather_paris" to "Какая погода в Париже?",
+            "simple_calculation" to "2 + 2 * 2 = ?",
+            "usd currency rates" to "Какой курс доллара?"
         ).forEach { (key, label) ->
             Row {
                 RadioButton(
